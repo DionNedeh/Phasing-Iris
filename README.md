@@ -2,7 +2,7 @@
 
 *A Voelori game*
 
-**[Play it in your browser](https://dionnedeh.github.io/Phasing-Iris/)** · [Watch the trailer](https://dionnedeh.github.io/Phasing-Iris/trailer.mp4) · [Download version 1.0.1 to play offline (ZIP, 2 MB)](release/phasing-iris-1.0.1.zip?raw=true)
+**[Play it in your browser](https://dionnedeh.github.io/Phasing-Iris/)** · [Watch the trailer](https://dionnedeh.github.io/Phasing-Iris/trailer.mp4) · [Download version 1.0.2 to play offline (ZIP, 2 MB)](release/phasing-iris-1.0.2.zip?raw=true)
 
 V was minutes from dinner when another version of him walked in and took his place. Now he's loose between universes, and every time he loses, the world around him changes. Fight your way across them, one evening at a time, back to Voelori: his wife, his daughter and his own front door.
 
@@ -20,7 +20,7 @@ A fast, cel-shaded roguelike. Free, with nothing to install and no account.
 
 **Online:** open [the game](https://dionnedeh.github.io/Phasing-Iris/) in Chrome, Edge, Firefox or Safari. Click or press a key on the title screen to start the sound.
 
-**Offline:** download the [ZIP](release/phasing-iris-1.0.1.zip?raw=true), extract it to a folder you plan to keep and open `index.html`.
+**Offline:** download the [ZIP](release/phasing-iris-1.0.2.zip?raw=true), extract it to a folder you plan to keep and open `index.html`.
 
 | Keyboard and mouse | Controller | |
 |---|---|---|
@@ -32,6 +32,8 @@ A fast, cel-shaded roguelike. Free, with nothing to install and no account.
 | E, F | LB | Use, talk, open |
 | Tab, B | View | Your build and the way so far |
 | Esc, P | Menu | Pause and settings |
+
+Once you click, the mouse stays in the game, so you can't click out of it in a fight. Esc pauses and lets it go.
 
 Every key and button can be changed under **Settings**. There are also settings for text size, captions, contrast, screen shake, calmer motion, aim help and how much damage V takes. On a phone, hold it sideways and use the touch controls. The game was made for a computer, and a keyboard or controller feels best.
 
